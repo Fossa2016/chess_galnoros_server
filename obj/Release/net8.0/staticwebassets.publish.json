@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "7dDxd3b341ylRCumsOzLiz00Kdns1zwRjoWViwt6Vzs=",
+  "Source": "ChessGalnorosServer",
+  "BasePath": "_content/ChessGalnorosServer",
+  "Mode": "Default",
+  "ManifestType": "Publish",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
