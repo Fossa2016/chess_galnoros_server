@@ -1,1 +1,5 @@
 Config.cs
+bin/
+obj/
+publish/
+build/
