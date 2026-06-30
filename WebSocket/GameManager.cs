@@ -96,20 +96,15 @@ namespace ChessServer.WebSocket
         public async Task HandleDisconnect(ClientConnection player)
         {
             string roomId = _roomManager.GetPlayerRoom(player.UserId);
-Console.WriteLine(1);
             if (roomId == null)
                 return;
-Console.WriteLine(2);
             if (!_sessions.TryGetValue(roomId, out GameSession session))
                 return;
-Console.WriteLine(3);
             if (!session.IsActive)
                 return;
-Console.WriteLine(4);
             Room room = _roomManager.GetRoom(roomId);
             if (room == null)
                 return;
-Console.WriteLine(5);
             ClientConnection opponent = room.GetOpponent(player);
 
             await HandleEndGamePacket(roomId, GameEndReason.Disconnect, room.GetPlayerColor(opponent), player);

@@ -9,7 +9,7 @@ namespace ChessServer.Models.DB
         protected override void OnConfiguring(DbContextOptionsBuilder options)
         {
             string connectionString = Environment.GetEnvironmentVariable("DB_CONNECTION")
-                ?? "Host=localhost;Port=5432;Database=fsbase;Username=postgres;Password=11101";
+                ?? "";
 
             options.UseNpgsql(connectionString);
         }

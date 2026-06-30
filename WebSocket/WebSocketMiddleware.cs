@@ -101,7 +101,6 @@ namespace ChessServer.WebSocket
             {
                 while (true)
                 {
-                    //Console.WriteLine(3.5);
                     if (queue.TryDequeue(out string message))
                     {
                         if (message == null)
